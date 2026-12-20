@@ -1,4 +1,4 @@
-# HEADING 1 Exploratory Data Analysis w/ SQL: Job Market Analysis
+# Exploratory Data Analysis w/ SQL: Job Market Analysis
 
 ![Project 1 Overview](../Images/1_1_Project1_EDA.png)
 
